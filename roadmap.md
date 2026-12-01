@@ -1,0 +1,6 @@
+- [x] Build the AutoMotif input workspace and route metadata.
+- [x] Implement regex-to-NFA-to-minimized-DFA compilation and explainable motif scans.
+- [x] Add Aho–Corasick restriction-site mapping, fragment sizing, and naive-search comparison.
+- [x] Run automata and restriction-site tests, including comparison against Python's `re` module.
+- [ ] Verify the main workflows at desktop and mobile sizes.
+- [ ] Check the preview build signal, review the final task list, and commit the changes.
